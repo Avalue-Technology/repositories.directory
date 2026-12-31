@@ -9,6 +9,7 @@ This is a categorized overview of Avalue Technology Inc. - GitHub Repositories.
 Repositories in this category primarily consist of application methods or use cases tailored to specific contexts.
 
 - [KAMonitor ELI5](https://github.com/Avalue-Technology/kamonitor)
+- [Case Desk](https://github.com/Avalue-Technology/case-desk)
 
 ---
 
